@@ -1,0 +1,5 @@
+{% capture review_count %}{% bibliography_count --query @*[status=review] %}{% endcapture %}
+{% unless review_count == '0' %}
+  <h2 class="bibliography">Under Review</h2>
+  {% bibliography --group_by none --query @*[status=review] %}
+{% endunless %}

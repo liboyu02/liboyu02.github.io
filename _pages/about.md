@@ -26,7 +26,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am currently a third year Ph.D. candidate at School of Computer Science, Peking University. My supervisor is Prof. [Boxin Shi](http://camera.pku.edu.cn/). I received my B.Sc. degree from School of Electronic Engineering and Computer Science in Peking University. My research interest lies in computer vision and computational photography. 
+I am currently a third year Ph.D. candidate at School of Computer Science, Peking University. My supervisor is Prof. [Boxin Shi](http://camera.pku.edu.cn/). I received my B.Sc. degree from School of Electronic Engineering and Computer Science in Peking University. My research interest spans neuromorphic vision (including event-based vision), Vision Language Models (VLMs), diffusion models, multimodal understanding and generation.
+ <!-- My research interest lies in computer vision and computational photography.  -->
 
 My Email is liboyu \[AT\] pku \[DOT\] edu \[DOT\] cn.
 
